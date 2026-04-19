@@ -1,0 +1,31 @@
+LOAD M(27) ; SUB M(26)
+JUMP+M(2,0:19)  ; HALT
+LOAD M(27) ; ADD  M(26)
+RSH         ; STOR M(28)
+ADD M(19)   ; STOR M(5,28:39)
+LOAD M(30)  ; SUB  M(0)
+JUMP+M(9,0:19)  ; nop
+JUMP+M(12,0:19) ; nop
+JUMP M(13,0:19) ; nop
+LOAD M(28) ; ADD M(29)
+STOR M(26) ; nop
+JUMP M(0,0:19)  ; nop
+HALT    ; nop
+LOAD M(28) ; SUB M(29)
+STOR M(27) ; nop
+JUMP M(0,0:19)  ; nop
+
+
+
+20
+0
+1
+2
+3
+4
+5
+0
+5
+0
+1
+4
