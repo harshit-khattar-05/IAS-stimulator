@@ -33,5 +33,5 @@ Currently, the project includes an implementation of the **Binary Search algorit
 2. **Execute the Simulation:**
    Run the processor simulator to execute the newly generated binary file:
    `python Processorcode.py`
-   3. **View the Results:**
+3. **View the Results:**
    Open `processoroutput.txt` 
